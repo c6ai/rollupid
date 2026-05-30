@@ -45,7 +45,7 @@
     "@proofzero/utils": "workspace:*",
     "@trpc/server": "10.8.1",
     "cross-env": "7.0.3",
-    "drizzle-orm": "0.16.1",
+    "drizzle-orm": "0.45.2",
     "drizzle-orm-sqlite": "0.16.1",
     "reflect-metadata": "0.1.13",
     "sqlite3": "5.1.2",
